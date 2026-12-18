@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="452" viewBox="0 0 860 452">
+<rect width="860" height="452" rx="12" fill="#0d1117"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f57"/><circle cx="52" cy="26" r="7" fill="#febc2e"/><circle cx="76" cy="26" r="7" fill="#28c840"/>
+<text x="430" y="32" fill="#8b949e" font-family="monospace" font-size="15" text-anchor="middle">star-doctor</text>
+<text x="28" y="72" fill="#7ee787" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">$ star-doctor octocat/Hello-World</text>
+<text x="28" y="102" fill="#f0f6fc" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">Star-readiness score: 27/100 (grade F)</text>
+<text x="28" y="132" fill="#8b949e" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">Traction: 4085 stars (reported, not scored)</text>
+<text x="28" y="192" fill="#ff7b72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">[x] License (0/8) - others cannot legally reuse the code</text>
+<text x="28" y="222" fill="#ff7b72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">[x] Install section (0/8) - friction here kills stars</text>
+<text x="28" y="252" fill="#ff7b72" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">[x] Topics (0/6) - strangers cannot find this repo</text>
+<text x="28" y="312" fill="#f0f6fc" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">Fix these first:</text>
+<text x="28" y="342" fill="#79c0ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">1. Add an MIT LICENSE file</text>
+<text x="28" y="372" fill="#79c0ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">2. Add a copy-paste Install section</text>
+<text x="28" y="402" fill="#79c0ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19">3. Add topics so people can discover it</text>
+</svg>
